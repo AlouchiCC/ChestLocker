@@ -1,0 +1,7 @@
+name: ChestLocker
+version: 1.1
+main: fr.alouchi.cl.Main
+commands:
+  lock:
+    description: Lock a chest
+    usage: /lock
